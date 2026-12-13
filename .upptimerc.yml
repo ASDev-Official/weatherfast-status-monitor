@@ -13,7 +13,7 @@ sites:
     url: "https://geocoding-api.open-meteo.com/v1/search?name=Berlin&count=10&language=en&format=json"
   
   - name: "API - Global - Weather"
-    url: "https://api.open-meteo.com/v1/forecast"
+    url: "https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&current=temperature_2m,wind_speed_10m&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m"
   
   - name: "API - Global - Air Quality"
     url: "https://air-quality-api.open-meteo.com/v1/air-quality"
