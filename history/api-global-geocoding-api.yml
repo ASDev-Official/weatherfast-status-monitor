@@ -1,7 +1,7 @@
 url: https://geocoding-api.open-meteo.com/v1/search?name=Berlin&count=10&language=en&format=json
 status: up
 code: 200
-responseTime: 417
-lastUpdated: 2026-12-13T10:39:34.588Z
+responseTime: 466
+lastUpdated: 2026-12-14T10:23:46.743Z
 startTime: 2026-05-29T14:59:10.238Z
 generator: Upptime <https://github.com/upptime/upptime>
