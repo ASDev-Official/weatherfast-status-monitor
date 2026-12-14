@@ -60,17 +60,17 @@
     "url": "https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&current=temperature_2m,wind_speed_10m&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m",
     "icon": "https://icons.duckduckgo.com/ip3/api.open-meteo.com.ico",
     "slug": "api-global-weather",
-    "status": "up",
-    "uptime": "94.18%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "16.02%",
-    "uptimeMonth": "63.90%",
-    "uptimeYear": "94.18%",
-    "time": 442,
-    "timeDay": 135,
-    "timeWeek": 107,
-    "timeMonth": 114,
-    "timeYear": 442,
+    "status": "down",
+    "uptime": "94.19%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "21.95%",
+    "uptimeMonth": "63.93%",
+    "uptimeYear": "94.19%",
+    "time": 440,
+    "timeDay": 99,
+    "timeWeek": 102,
+    "timeMonth": 112,
+    "timeYear": 440,
     "dailyMinutesDown": {
       "2026-07-03": 261,
       "2026-07-04": 289,
@@ -88,7 +88,8 @@
       "2026-12-05": 1440,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
-      "2026-12-02": 362
+      "2026-12-02": 362,
+      "2026-12-14": 0
     }
   },
   {
