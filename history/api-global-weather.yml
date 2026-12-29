@@ -1,7 +1,7 @@
 url: https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&current=temperature_2m,wind_speed_10m&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m
 status: up
 code: 200
-responseTime: 196
-lastUpdated: 2026-12-28T02:37:05.304Z
+responseTime: 1048
+lastUpdated: 2026-12-29T04:31:48.065Z
 startTime: 2026-05-29T15:05:34.410Z
 generator: Upptime <https://github.com/upptime/upptime>
